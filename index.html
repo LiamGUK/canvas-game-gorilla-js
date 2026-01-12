@@ -1,0 +1,41 @@
+<!-- link: https://www.freecodecamp.org/news/gorillas-game-in-javascript/ -->
+<!-- https://www.freecodecamp.org/news/gorillas-game-in-javascript/#:~:text=How%20to%20draw%20the%20throw%20trajectory -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Canvas | Game</title>
+    <script type="module" defer src="./js/script.js"></script>
+  </head>
+  <body>
+    <main>
+      <canvas id="game">
+        <span class="fallback-txt">
+          Your browser does not support this feature, please update to view.
+        </span>
+      </canvas>
+
+      <div id="info-left">
+        <h3>Player 1</h3>
+        <p>Angle: <span class="angle">0</span>°</p>
+        <p>Velocity: <span class="velocity">0</span></p>
+      </div>
+
+      <div id="info-right">
+        <h3>Player 2</h3>
+        <p>Angle: <span class="angle">0</span>°</p>
+        <p>Velocity: <span class="velocity">0</span></p>
+      </div>
+
+      <!-- element to position on top of canvas - acts as an anchor for event for drawn canvas element (mimics position based on drawn canvas item) -->
+      <div id="bomb-grab-area"></div>
+
+      <div id="congratulations">
+        <h1><span id="winner">?</span> won!</h1>
+        <button id="new-game">New Game</button>
+      </div>
+    </main>
+  </body>
+</html>
